@@ -1,7 +1,29 @@
 {
-"generated": "2026-11-28",
+"generated": "2026-11-29T06:00:00+05:30",
 "sections": {
 "New Releases": [
+{
+"id": 1084242,
+"type": "movie",
+"media": "movie",
+"name": "Zootopia 2",
+"name_ml": "\u0d38\u0d42\u0d1f\u0d4d\u0d1f\u0d4b\u0d2a\u0d4d\u0d2a\u0d3f\u0d2f 2",
+"year": "2025",
+"poster_path": "/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+"backdrop_path": "/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
+"overview": "After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find themselves on the twisting trail of a great mystery when Gary De'Snake arrives and turns the animal metropolis upside down. To crack the case, Judy and Nick must go undercover to unexpected new parts of town, where their growing partnership is tested like never before.",
+"genre_ids": [
+12,
+16,
+35,
+9648,
+10751
+],
+"post_url": "https://malayalamsubtitles.org/languages/english/zootopia-2-2025/",
+"imdb_id": "tt26443597",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/Zootopia-2_poster.jpg.webp",
+"ml_src": "msone"
+},
 {
 "id": 1385536,
 "type": "movie",
@@ -178,24 +200,6 @@
 "post_url": "https://malayalamsubtitles.org/languages/english/deep-water-2026/",
 "imdb_id": "tt29516222",
 "ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/Deep-Water-2026-2.jpg.webp",
-"ml_src": "msone"
-},
-{
-"id": 1659441,
-"type": "movie",
-"media": "movie",
-"name": "Savage Prey",
-"name_ml": "\u0d38\u0d3e\u0d35\u0d47\u0d1c\u0d4d \u0d2a\u0d4d\u0d30\u0d47",
-"year": "2026",
-"poster_path": "/sw51DrxbE1PuJxiqfl3dsZHA3tX.jpg",
-"backdrop_path": "/aLKeC5KEC4YQEwyZcXOivHJHlq4.jpg",
-"overview": "In the remote Scottish Highlands, a desperate mother searches for her missing son, finding herself trapped in a twisted struggle for survival.",
-"genre_ids": [
-53
-],
-"post_url": "https://malayalamsubtitles.org/languages/english/savage-prey-2026/",
-"imdb_id": "tt38072958",
-"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/Savage-Prey-2026.jpg.webp",
 "ml_src": "msone"
 }
 ],
@@ -531,6 +535,28 @@
 ]
 },
 "archive": [
+{
+"id": 1084242,
+"type": "movie",
+"media": "movie",
+"name": "Zootopia 2",
+"name_ml": "\u0d38\u0d42\u0d1f\u0d4d\u0d1f\u0d4b\u0d2a\u0d4d\u0d2a\u0d3f\u0d2f 2",
+"year": "2025",
+"poster_path": "/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+"backdrop_path": "/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
+"overview": "After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find themselves on the twisting trail of a great mystery when Gary De'Snake arrives and turns the animal metropolis upside down. To crack the case, Judy and Nick must go undercover to unexpected new parts of town, where their growing partnership is tested like never before.",
+"genre_ids": [
+12,
+16,
+35,
+9648,
+10751
+],
+"post_url": "https://malayalamsubtitles.org/languages/english/zootopia-2-2025/",
+"imdb_id": "tt26443597",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/Zootopia-2_poster.jpg.webp",
+"ml_src": "msone"
+},
 {
 "id": 1385536,
 "type": "movie",
