@@ -1,7 +1,7 @@
 {
 "generated": "2026-11-30T00:30:03",
 "site": "https://moviemirrorsubtitles.com",
-"total": 872,
+"total": 873,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -18724,6 +18724,22 @@
 "overview": "After his six-year-old daughter is abducted, a desperate father takes justice into his own hands when he loses faith in the detective leading the investigation, setting both men on a collision course as the search descends into obsession and moral compromise.",
 "ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2025/02/Prisoners-.jpg.webp",
 "ml_src": "msone"
+},
+{
+"post_url": "https://moviemirrorsubtitles.com/the-dreamseller-2016/",
+"name_ml": "\u0d26 \u0d21\u0d4d\u0d30\u0d40\u0d02\u0d38\u0d46\u0d32\u0d4d\u0d32\u0d7c",
+"name_en": "The Dreamseller",
+"year": "2016",
+"imdb_id": "tt5496926",
+"type": "movie",
+"genres": [
+"Drama"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/11/The_Dreamseller_2016_PORTUGUESE_1080p_WEBRip_x264_VXT@MMsubtitiles.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/11/The-Dream-Seller.jpg",
+"_lastmod": "2026-11-30T13:45:15+00:00",
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/11/The-Dream-Seller-768x1083.jpg",
+"ml_src": "goatmm"
 }
 ]
 }
