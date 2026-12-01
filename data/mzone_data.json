@@ -1,7 +1,27 @@
 {
-"generated": "2026-11-29T06:00:00+05:30",
+"generated": "2026-12-01T06:00:00+05:30",
 "sections": {
 "New Releases": [
+{
+"id": 1384216,
+"type": "movie",
+"media": "movie",
+"name": "The Dog Stars",
+"name_ml": "\u0d26 \u0d21\u0d4b\u0d17\u0d4d \u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d3e\u0d7c\u0d38\u0d4d",
+"year": "2026",
+"poster_path": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
+"backdrop_path": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+"overview": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he\u2019s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
+"genre_ids": [
+28,
+53,
+878
+],
+"post_url": "https://malayalamsubtitles.org/languages/english/the-dog-stars-2026/",
+"imdb_id": "tt21285562",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/The-Dog-Stars-2026.jpg.webp",
+"ml_src": "msone"
+},
 {
 "id": 1269325,
 "type": "movie",
@@ -179,26 +199,6 @@
 "post_url": "https://malayalamsubtitles.org/languages/french/the-night-belongs-to-lovers-2021/",
 "imdb_id": "tt13779412",
 "ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/The-Night-Belongs-to-Lovers-2021-B.jpg.webp",
-"ml_src": "msone"
-},
-{
-"id": 299534,
-"type": "movie",
-"media": "movie",
-"name": "Avengers: Endgame Encore",
-"name_ml": "\u0d05\u0d35\u0d1e\u0d4d\u0d1a\u0d47\u0d34\u0d4d\u200c\u0d38\u0d4d: \u0d0e\u0d7b\u0d21\u0d4d\u0d17\u0d46\u0d2f\u0d3f\u0d02 \u0d0e\u0d7b\u0d15\u0d4b\u0d7c",
-"year": "2026",
-"poster_path": "/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
-"backdrop_path": "/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-"overview": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
-"genre_ids": [
-12,
-878,
-28
-],
-"post_url": "https://malayalamsubtitles.org/languages/english/avengers-endgame-2026/",
-"imdb_id": "tt4154796",
-"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2019/08/Avengers.Endgame.Encore-A.jpg.webp",
 "ml_src": "msone"
 }
 ],
@@ -534,6 +534,26 @@
 ]
 },
 "archive": [
+{
+"id": 1384216,
+"type": "movie",
+"media": "movie",
+"name": "The Dog Stars",
+"name_ml": "\u0d26 \u0d21\u0d4b\u0d17\u0d4d \u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d3e\u0d7c\u0d38\u0d4d",
+"year": "2026",
+"poster_path": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
+"backdrop_path": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+"overview": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he\u2019s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
+"genre_ids": [
+28,
+53,
+878
+],
+"post_url": "https://malayalamsubtitles.org/languages/english/the-dog-stars-2026/",
+"imdb_id": "tt21285562",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/The-Dog-Stars-2026.jpg.webp",
+"ml_src": "msone"
+},
 {
 "id": 1269325,
 "type": "movie",
