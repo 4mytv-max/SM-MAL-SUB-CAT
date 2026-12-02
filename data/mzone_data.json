@@ -1,7 +1,26 @@
 {
-"generated": "2026-12-01T06:00:00+05:30",
+"generated": "2026-12-02",
 "sections": {
 "New Releases": [
+{
+"id": 103,
+"type": "movie",
+"media": "movie",
+"name": "Taxi Driver",
+"name_ml": "\u0d1f\u0d3e\u0d15\u0d4d\u0d38\u0d3f \u0d21\u0d4d\u0d30\u0d48\u0d35\u0d7c",
+"year": "1976",
+"poster_path": "/ekstpH614fwDX8DUln1a2Opz0N8.jpg",
+"backdrop_path": "/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
+"overview": "Suffering from insomnia, disturbed loner Travis Bickle takes a job as a New York City cabbie, haunting the streets nightly, growing increasingly detached from reality as he dreams of cleaning up the filthy city.",
+"genre_ids": [
+80,
+18
+],
+"post_url": "https://malayalamsubtitles.org/languages/english/taxi-driver-1976/",
+"imdb_id": "tt0075314",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/Taxi.Driver.1976.Side_.A.jpg.webp",
+"ml_src": "msone"
+},
 {
 "id": 1384216,
 "type": "movie",
@@ -180,25 +199,6 @@
 "post_url": "https://malayalamsubtitles.org/languages/english/the-revenant-2015/",
 "imdb_id": "tt1663202",
 "ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/The.Revenant.2015.jpg.webp",
-"ml_src": "msone"
-},
-{
-"id": 784130,
-"type": "movie",
-"media": "movie",
-"name": "The Night Belongs to Lovers",
-"name_ml": "\u0d26 \u0d28\u0d48\u0d31\u0d4d\u0d31\u0d4d \u0d2c\u0d3f\u0d32\u0d4b\u0d19\u0d4d\u0d19\u0d4d\u0d38\u0d4d \u0d1f\u0d41 \u0d32\u0d35\u0d47\u0d34\u0d4d\u0d38\u0d4d",
-"year": "2021",
-"poster_path": "/v7BHluWuDVffDWU1ijWmd2DM5hZ.jpg",
-"backdrop_path": "/mVHPPi946Qu1gEIthe5SCt9QHT5.jpg",
-"overview": "An encounter. Between waves and cliffs. The night. In a week, he gets married. For years, she no longer believes in pleasure. They meet. They play. They speak. They want each other. As a gift - unconditionally. Like a dance - on the edge of the void. For one night. One night only. Their only night.",
-"genre_ids": [
-10749,
-18
-],
-"post_url": "https://malayalamsubtitles.org/languages/french/the-night-belongs-to-lovers-2021/",
-"imdb_id": "tt13779412",
-"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/The-Night-Belongs-to-Lovers-2021-B.jpg.webp",
 "ml_src": "msone"
 }
 ],
@@ -534,6 +534,25 @@
 ]
 },
 "archive": [
+{
+"id": 103,
+"type": "movie",
+"media": "movie",
+"name": "Taxi Driver",
+"name_ml": "\u0d1f\u0d3e\u0d15\u0d4d\u0d38\u0d3f \u0d21\u0d4d\u0d30\u0d48\u0d35\u0d7c",
+"year": "1976",
+"poster_path": "/ekstpH614fwDX8DUln1a2Opz0N8.jpg",
+"backdrop_path": "/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
+"overview": "Suffering from insomnia, disturbed loner Travis Bickle takes a job as a New York City cabbie, haunting the streets nightly, growing increasingly detached from reality as he dreams of cleaning up the filthy city.",
+"genre_ids": [
+80,
+18
+],
+"post_url": "https://malayalamsubtitles.org/languages/english/taxi-driver-1976/",
+"imdb_id": "tt0075314",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/Taxi.Driver.1976.Side_.A.jpg.webp",
+"ml_src": "msone"
+},
 {
 "id": 1384216,
 "type": "movie",
@@ -30990,7 +31009,9 @@
 ],
 "post_url": "https://malayalamsubtitles.org/languages/korean/murderer-2014/",
 "imdb_id": "tt37718411",
-"cert": "15"
+"cert": "15",
+"ml_poster": "https://malayalamsubtitles.in/img/6AoB3LPJd3-300.webp",
+"ml_src": "goatmm"
 },
 {
 "id": 300433,
