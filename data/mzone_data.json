@@ -1,7 +1,27 @@
 {
-"generated": "2026-12-02",
+"generated": "2026-12-03",
 "sections": {
 "New Releases": [
+{
+"id": 469722,
+"type": "movie",
+"media": "movie",
+"name": "Trauma",
+"name_ml": "\u0d1f\u0d4d\u0d30\u0d4b\u0d2e",
+"year": "2017",
+"poster_path": "/wbtU44cXUa57LV4rCIVuFBSBRql.jpg",
+"backdrop_path": "/3qdHH6aE5rt0XW561tGa3EYffTh.jpg",
+"overview": "Four friends visit a rural locality of Chile, are brutally attacked by a man and his son. After not finding help in the town, they decide to confront these men with the help of a pair of policemen. But in this way, they will discover that their attackers have in their blood the direct legacy of the darkest period of Chilean history and will have to face the most brutal enemy.",
+"genre_ids": [
+27,
+53,
+18
+],
+"post_url": "https://malayalamsubtitles.org/languages/spanish/trauma-2017/",
+"imdb_id": "tt6705640",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/Trauma1.jpg.webp",
+"ml_src": "msone"
+},
 {
 "id": 103,
 "type": "movie",
@@ -179,26 +199,6 @@
 "post_url": "https://malayalamsubtitles.org/languages/korean/possible-love-2026/",
 "imdb_id": "tt37803364",
 "ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/Possible.Love_.2026.Side_.A.jpg.webp",
-"ml_src": "msone"
-},
-{
-"id": 281957,
-"type": "movie",
-"media": "movie",
-"name": "The Revenant",
-"name_ml": "\u0d26 \u0d31\u0d46\u0d35\u0d46\u0d28\u0d28\u0d4d\u0d31\u0d4d",
-"year": "2015",
-"poster_path": "/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
-"backdrop_path": "/hEQYZq2CDB2LSJVxxlazdBOKeyW.jpg",
-"overview": "In the 1820s, a frontiersman, Hugh Glass, sets out on a path of vengeance against those who left him for dead after a bear mauling.",
-"genre_ids": [
-37,
-18,
-12
-],
-"post_url": "https://malayalamsubtitles.org/languages/english/the-revenant-2015/",
-"imdb_id": "tt1663202",
-"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/The.Revenant.2015.jpg.webp",
 "ml_src": "msone"
 }
 ],
@@ -534,6 +534,26 @@
 ]
 },
 "archive": [
+{
+"id": 469722,
+"type": "movie",
+"media": "movie",
+"name": "Trauma",
+"name_ml": "\u0d1f\u0d4d\u0d30\u0d4b\u0d2e",
+"year": "2017",
+"poster_path": "/wbtU44cXUa57LV4rCIVuFBSBRql.jpg",
+"backdrop_path": "/3qdHH6aE5rt0XW561tGa3EYffTh.jpg",
+"overview": "Four friends visit a rural locality of Chile, are brutally attacked by a man and his son. After not finding help in the town, they decide to confront these men with the help of a pair of policemen. But in this way, they will discover that their attackers have in their blood the direct legacy of the darkest period of Chilean history and will have to face the most brutal enemy.",
+"genre_ids": [
+27,
+53,
+18
+],
+"post_url": "https://malayalamsubtitles.org/languages/spanish/trauma-2017/",
+"imdb_id": "tt6705640",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/Trauma1.jpg.webp",
+"ml_src": "msone"
+},
 {
 "id": 103,
 "type": "movie",
