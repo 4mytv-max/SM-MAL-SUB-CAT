@@ -1,13 +1,37 @@
 {
-"generated": "2026-12-02T00:32:15",
+"generated": "2026-12-03T00:30:14",
 "site": "https://malayalamsubtitles.in",
-"total": 534,
+"total": 535,
 "missing_imdb": [
 "https://malayalamsubtitles.in/release/dahmer-monster-the-jefry-dahmer-story-2022/",
 "https://malayalamsubtitles.in/release/one-fine-week-2019/"
 ],
 "errors": [],
 "items": [
+{
+"post_url": "https://malayalamsubtitles.in/release/yodha-2024/",
+"name_en": "YODHA",
+"name_ml": "\u0d2f\u0d4b\u0d26\u0d4d\u0d27",
+"year": "2024",
+"imdb_id": "tt16139258",
+"type": "movie",
+"genres": [
+"Action",
+"Thriller"
+],
+"language": "\u0d39\u0d3f\u0d28\u0d4d\u0d26\u0d3f",
+"director": "Sagar Ambre, Pushkar Ojha",
+"translator": "\u0d06\u0d26\u0d3f\u0d24\u0d4d\u0d24\u0d4d",
+"sub_url": "https://wp.malayalamsubtitles.in/download/2061",
+"site_poster": null,
+"poster_url": "https://malayalamsubtitles.in/img/goatblack.webp",
+"tmdb_id": 899718,
+"poster_path": "/ZbqGdBVXGkBXlXOvYnsK86SgSW.jpg",
+"backdrop_path": "/pnoOhdjceFu62dns1B1pfbdZOEy.jpg",
+"overview": "When terrorists hijack a passenger plane, a suspended commando onboard under mysterious circumstances, crafts a plan to thwart the hijackers and safeguard the passengers' survival despite the engine's failure.",
+"ml_poster": "https://malayalamsubtitles.in/img/heZw0Jftsl-300.webp",
+"ml_src": "goatmm"
+},
 {
 "post_url": "https://malayalamsubtitles.in/release/murder-report-2025/",
 "name_en": "MURDER REPORT",
