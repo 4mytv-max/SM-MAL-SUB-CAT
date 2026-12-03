@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-02T00:32:43",
+"generated": "2026-12-03T00:28:41",
 "site": "https://moviemirrorsubtitles.com",
-"total": 874,
+"total": 875,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,26 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/love-me-not-2006/",
+"name_ml": "\u0d32\u0d57 \u0d2e\u0d3f \u0d28\u0d4b\u0d1f\u0d4d\u0d1f\u0d4d",
+"name_en": "Love Me Not",
+"year": "2006",
+"imdb_id": "tt0904068",
+"type": "movie",
+"genres": [
+"Romance"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Love-Me-Not-2006@MMsubtitiles.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Love-Me-Not.jpg",
+"_lastmod": "2026-12-02T12:47:51+00:00",
+"tmdb_id": 37840,
+"poster_path": "/9vpcsqZuuOOlWuh3T2WtcSDVHXW.jpg",
+"backdrop_path": "/xmWywHhSzHhu8GVJvMWtmEoq11f.jpg",
+"overview": "Julian has lived off the money he lures from his rich female customers. But now he faces usurious debts from a hasty expansion of his business, and he will be killed unless he clears the debt in one month. The only way to save himself is to pretend to be the long-lost brother of an heiress and kill her to get her huge fortune. Min, the blind heiress, cold-hearted like Julian, slowly opens herself to him, and he, too, falls for her. But Julian has to pay his creditor and what makes it worse for him is that the illness that took Min\u2019s eyesight relapsed, threatening her life.",
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Love-Me-Not-768x1083.jpg",
+"ml_src": "goatmm"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/hotel-rwanda-2004/",
 "name_ml": "\u0d39\u0d4b\u0d1f\u0d4d\u0d1f\u0d7d \u0d31\u0d41\u0d35\u0d3e\u0d23\u0d4d\u0d1f",
