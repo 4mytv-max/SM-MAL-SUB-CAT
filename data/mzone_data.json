@@ -1,7 +1,26 @@
 {
-"generated": "2026-12-03",
+"generated": "2026-12-04",
 "sections": {
 "New Releases": [
+{
+"id": 820609,
+"type": "movie",
+"media": "movie",
+"name": "No One Will Save You",
+"name_ml": "\u0d28\u0d4b \u0d35\u0d7a \u0d35\u0d3f\u0d7d \u0d38\u0d47\u0d35\u0d4d \u0d2f\u0d42",
+"year": "2023",
+"poster_path": "/ehGIDAMaYy6Eg0o8ga0oqflDjqW.jpg",
+"backdrop_path": "/zYlgqIpqJ1VAbvFhRhktAzIybVs.jpg",
+"overview": "A lonely woman battles extraterrestrials who threaten her future while forcing her to face her past.",
+"genre_ids": [
+27,
+878
+],
+"post_url": "https://malayalamsubtitles.org/languages/english/no-one-will-save-you-2023/",
+"imdb_id": "tt14509110",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/No-One-Will-Save-You.jpg.webp",
+"ml_src": "msone"
+},
 {
 "id": 469722,
 "type": "movie",
@@ -180,25 +199,6 @@
 "post_url": "https://malayalamsubtitles.org/languages/english/transformers-2007/",
 "imdb_id": "tt0418279",
 "ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/Transformers-2007-B.jpg.webp",
-"ml_src": "msone"
-},
-{
-"id": 1483525,
-"type": "movie",
-"media": "movie",
-"name": "Possible Love",
-"name_ml": "\u0d2a\u0d4b\u0d38\u0d3f\u0d2c\u0d3f\u0d7e \u0d32\u0d35\u0d4d",
-"year": "2026",
-"poster_path": "/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
-"backdrop_path": "/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
-"overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
-"genre_ids": [
-18,
-10749
-],
-"post_url": "https://malayalamsubtitles.org/languages/korean/possible-love-2026/",
-"imdb_id": "tt37803364",
-"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/Possible.Love_.2026.Side_.A.jpg.webp",
 "ml_src": "msone"
 }
 ],
@@ -534,6 +534,25 @@
 ]
 },
 "archive": [
+{
+"id": 820609,
+"type": "movie",
+"media": "movie",
+"name": "No One Will Save You",
+"name_ml": "\u0d28\u0d4b \u0d35\u0d7a \u0d35\u0d3f\u0d7d \u0d38\u0d47\u0d35\u0d4d \u0d2f\u0d42",
+"year": "2023",
+"poster_path": "/ehGIDAMaYy6Eg0o8ga0oqflDjqW.jpg",
+"backdrop_path": "/zYlgqIpqJ1VAbvFhRhktAzIybVs.jpg",
+"overview": "A lonely woman battles extraterrestrials who threaten her future while forcing her to face her past.",
+"genre_ids": [
+27,
+878
+],
+"post_url": "https://malayalamsubtitles.org/languages/english/no-one-will-save-you-2023/",
+"imdb_id": "tt14509110",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/No-One-Will-Save-You.jpg.webp",
+"ml_src": "msone"
+},
 {
 "id": 469722,
 "type": "movie",
