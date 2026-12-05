@@ -1,7 +1,26 @@
 {
-"generated": "2026-12-04",
+"generated": "2026-12-05",
 "sections": {
 "New Releases": [
+{
+"id": 1526650,
+"type": "movie",
+"media": "movie",
+"name": "Mudborn",
+"name_ml": "\u0d2e\u0d21\u0d4d\u0d2c\u0d4b\u0d7a",
+"year": "2025",
+"poster_path": "/laxF5iCQbfSqjDIsoaBOJtz2C1N.jpg",
+"backdrop_path": "/2pHCO95Lgp0FTN0P4ZxJHDOzukV.jpg",
+"overview": "Hsu-Chuan, who works at a game company, accidentally brings home a broken clay doll from a haunted house while developing a new horror VR game. Unexpectedly, his pregnant wife, Mu-Hua, a cultural relic restorer, develops an obsession with the doll and relentlessly tries to repair it. As strange things begin to happen in the house, Mu-Hua's condition deteriorates, and Hsu-Chuan, at his wits' end, seeks help from a spiritual medium, Ah-Sheng. Meanwhile, the horrifying secret hidden behind the clay doll begins to surface.",
+"genre_ids": [
+27,
+53
+],
+"post_url": "https://malayalamsubtitles.org/languages/mandarin/mudborn-2025/",
+"imdb_id": "tt38365045",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/Mudborn-2025-A-2.jpg.webp",
+"ml_src": "msone"
+},
 {
 "id": 820609,
 "type": "movie",
@@ -18,7 +37,7 @@
 ],
 "post_url": "https://malayalamsubtitles.org/languages/english/no-one-will-save-you-2023/",
 "imdb_id": "tt14509110",
-"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/No-One-Will-Save-You.jpg.webp",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/No-one-will-save-you-final.jpg.webp",
 "ml_src": "msone"
 },
 {
@@ -179,26 +198,6 @@
 "post_url": "https://malayalamsubtitles.org/languages/indonesian/never-surrender-2026/",
 "imdb_id": "tt39370926",
 "ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/Never.Surrender.2026-B.jpg.webp",
-"ml_src": "msone"
-},
-{
-"id": 1858,
-"type": "movie",
-"media": "movie",
-"name": "Transformers",
-"name_ml": "\u0d1f\u0d4d\u0d30\u0d3e\u0d7b\u0d38\u0d4d\u0d2b\u0d4b\u0d2e\u0d47\u0d34\u0d4d\u0d38\u0d4d",
-"year": "2007",
-"poster_path": "/lkZ9gqCEjzX85lKR6Jjd1uGAXNp.jpg",
-"backdrop_path": "/iCDMBi6WLjUBnt24dNwHqqF81UL.jpg",
-"overview": "Young teenager Sam Witwicky becomes involved in the ancient struggle between two extraterrestrial factions of transforming robots \u2013 the heroic Autobots and the evil Decepticons. Sam holds the clue to unimaginable power and the Decepticons will stop at nothing to retrieve it.",
-"genre_ids": [
-12,
-878,
-28
-],
-"post_url": "https://malayalamsubtitles.org/languages/english/transformers-2007/",
-"imdb_id": "tt0418279",
-"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/Transformers-2007-B.jpg.webp",
 "ml_src": "msone"
 }
 ],
@@ -535,6 +534,25 @@
 },
 "archive": [
 {
+"id": 1526650,
+"type": "movie",
+"media": "movie",
+"name": "Mudborn",
+"name_ml": "\u0d2e\u0d21\u0d4d\u0d2c\u0d4b\u0d7a",
+"year": "2025",
+"poster_path": "/laxF5iCQbfSqjDIsoaBOJtz2C1N.jpg",
+"backdrop_path": "/2pHCO95Lgp0FTN0P4ZxJHDOzukV.jpg",
+"overview": "Hsu-Chuan, who works at a game company, accidentally brings home a broken clay doll from a haunted house while developing a new horror VR game. Unexpectedly, his pregnant wife, Mu-Hua, a cultural relic restorer, develops an obsession with the doll and relentlessly tries to repair it. As strange things begin to happen in the house, Mu-Hua's condition deteriorates, and Hsu-Chuan, at his wits' end, seeks help from a spiritual medium, Ah-Sheng. Meanwhile, the horrifying secret hidden behind the clay doll begins to surface.",
+"genre_ids": [
+27,
+53
+],
+"post_url": "https://malayalamsubtitles.org/languages/mandarin/mudborn-2025/",
+"imdb_id": "tt38365045",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/Mudborn-2025-A-2.jpg.webp",
+"ml_src": "msone"
+},
+{
 "id": 820609,
 "type": "movie",
 "media": "movie",
@@ -550,7 +568,7 @@
 ],
 "post_url": "https://malayalamsubtitles.org/languages/english/no-one-will-save-you-2023/",
 "imdb_id": "tt14509110",
-"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/No-One-Will-Save-You.jpg.webp",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/No-one-will-save-you-final.jpg.webp",
 "ml_src": "msone"
 },
 {
