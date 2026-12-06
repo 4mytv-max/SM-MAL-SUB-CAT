@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-05T00:35:00",
+"generated": "2026-12-06T00:29:06",
 "site": "https://moviemirrorsubtitles.com",
-"total": 878,
+"total": 879,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,26 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/clayface-2026/",
+"name_ml": "\u0d15\u0d4d\u0d32\u0d47\u0d2b\u0d47\u0d38\u0d4d",
+"name_en": "Clayface",
+"year": "2026",
+"imdb_id": "tt34890576",
+"type": "movie",
+"genres": [
+"DCU"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Clayface.2026.WEB-DL-MovieMirror.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Clayface.jpg",
+"_lastmod": "2026-12-05T12:50:12+00:00",
+"tmdb_id": 1400940,
+"poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+"backdrop_path": "/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
+"overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self\u2026 but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/Clayface.2026-A.jpg.webp",
+"ml_src": "msone"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/swing-girls-2004/",
 "name_ml": "\u0d38\u0d4d\u0d35\u0d3f\u0d19\u0d4d \u0d17\u0d47\u0d7e\u0d38\u0d4d",
