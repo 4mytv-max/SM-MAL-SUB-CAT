@@ -1,7 +1,27 @@
 {
-"generated": "2026-12-05",
+"generated": "2026-12-06",
 "sections": {
 "New Releases": [
+{
+"id": 1400940,
+"type": "movie",
+"media": "movie",
+"name": "Clayface",
+"name_ml": "\u0d15\u0d4d\u0d32\u0d47\u0d2b\u0d47\u0d38\u0d4d",
+"year": "2026",
+"poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+"backdrop_path": "/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
+"overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self\u2026 but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+"genre_ids": [
+27,
+53,
+878
+],
+"post_url": "https://malayalamsubtitles.org/languages/english/clayface-2026/",
+"imdb_id": "tt34890576",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/Clayface.2026-A.jpg.webp",
+"ml_src": "msone"
+},
 {
 "id": 1526650,
 "type": "movie",
@@ -178,26 +198,6 @@
 "post_url": "https://malayalamsubtitles.org/languages/english/the-nice-guys-2016/",
 "imdb_id": "tt3799694",
 "ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/The.Nice_.Guys_.2016.Side-B.jpg.webp",
-"ml_src": "msone"
-},
-{
-"id": 1616687,
-"type": "movie",
-"media": "movie",
-"name": "Never Surrender",
-"name_ml": "\u0d28\u0d46\u0d35\u0d7c \u0d38\u0d31\u0d23\u0d4d\u0d1f\u0d7c",
-"year": "2026",
-"poster_path": "/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
-"backdrop_path": "/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg",
-"overview": "When a deadly gang descends on his remote home, a guilt-ridden veteran and the estranged grandchildren he barely knows must unite to survive.",
-"genre_ids": [
-28,
-80,
-53
-],
-"post_url": "https://malayalamsubtitles.org/languages/indonesian/never-surrender-2026/",
-"imdb_id": "tt39370926",
-"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/11/Never.Surrender.2026-B.jpg.webp",
 "ml_src": "msone"
 }
 ],
@@ -533,6 +533,26 @@
 ]
 },
 "archive": [
+{
+"id": 1400940,
+"type": "movie",
+"media": "movie",
+"name": "Clayface",
+"name_ml": "\u0d15\u0d4d\u0d32\u0d47\u0d2b\u0d47\u0d38\u0d4d",
+"year": "2026",
+"poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+"backdrop_path": "/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
+"overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self\u2026 but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+"genre_ids": [
+27,
+53,
+878
+],
+"post_url": "https://malayalamsubtitles.org/languages/english/clayface-2026/",
+"imdb_id": "tt34890576",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/Clayface.2026-A.jpg.webp",
+"ml_src": "msone"
+},
 {
 "id": 1526650,
 "type": "movie",
