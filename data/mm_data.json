@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-07T00:29:06",
+"generated": "2026-12-08T00:30:16",
 "site": "https://moviemirrorsubtitles.com",
-"total": 880,
+"total": 881,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,40 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/x-men-first-class-2011/",
+"name_ml": "X-\u0d2e\u0d46\u0d7b: \u0d2b\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d4d \u0d15\u0d4d\u0d32\u0d3e\u0d38\u0d4d\u0d38\u0d4d\u200c",
+"name_en": "X-Men : First Class",
+"year": "2011",
+"imdb_id": "tt1270798",
+"type": "movie",
+"genres": [
+"Marvel",
+"X-Men Universe"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/X-Men.First_.Class.2011.UHD_.Blu-Ray.MovieMirror.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/X-Men_first_Class.jpg",
+"_lastmod": "2026-12-07T11:26:14+00:00",
+"tmdb_id": 49538,
+"media": "movie",
+"poster_path": "/hNEokmUke0dazoBhttFN0o3L7Xv.jpg",
+"backdrop_path": "/yhp5Pt4GugkCs5mz63qWz5khHXe.jpg",
+"overview": "Before Charles Xavier and Erik Lensherr took the names Professor X and Magneto, they were two young men discovering their powers for the first time. Before they were arch-enemies, they were closest of friends, working together with other mutants (some familiar, some new), to stop the greatest threat the world has ever known.",
+"omdb": {
+"imdbRating": "7.7",
+"rt": 86,
+"rated": "PG-13",
+"runtime": "131 min",
+"metascore": "65",
+"genre": "Action, Sci-Fi",
+"director": "Matthew Vaughn",
+"actors": "James McAvoy, Michael Fassbender, Jennifer Lawrence",
+"language": "English, German, French, Spanish, Russian",
+"fetched": "2026-12-08"
+},
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2020/01/xmen-first-class.jpg.webp",
+"ml_src": "msone"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/418-2026/",
 "name_ml": "418",
@@ -1013,8 +1047,8 @@
 "poster_path": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
 "backdrop_path": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
 "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/IMG_20261201_120552_925-768x1083.jpg",
-"ml_src": "goatmm",
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2026/12/Whalefall-2026-A.jpg.webp",
+"ml_src": "msone",
 "omdb": {
 "imdbRating": "N/A",
 "rt": null,
