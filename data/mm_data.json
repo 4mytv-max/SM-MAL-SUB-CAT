@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-08T00:30:16",
+"generated": "2026-12-09T00:28:44",
 "site": "https://moviemirrorsubtitles.com",
-"total": 881,
+"total": 882,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,40 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/frenzy-1972/",
+"name_ml": "\u0d2b\u0d4d\u0d30\u0d46\u0d7b\u0d38\u0d3f",
+"name_en": "Frenzy",
+"year": "1972",
+"imdb_id": "tt0068611",
+"type": "movie",
+"genres": [
+"Dark comedy",
+"psychological thriller"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Frenzy.1972.1080p.BluRay.X264@MMsubtitiles.srt.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Frenzy.jpg",
+"_lastmod": "2026-12-08T09:38:01+00:00",
+"tmdb_id": 573,
+"media": "movie",
+"poster_path": "/4SFvqrlSigAt9tnhXFSMyKeJWQk.jpg",
+"backdrop_path": "/feiECea2yhyiNRAfvqXzbQFgR1W.jpg",
+"overview": "London is terrorized by a vicious sex killer known as The Necktie Murderer. Following the brutal slaying of his ex-wife, down-on-his-luck Richard Blaney is suspected by the police of being the killer. He goes on the run, determined to prove his innocence.",
+"omdb": {
+"imdbRating": "7.4",
+"rt": 89,
+"rated": "R",
+"runtime": "116 min",
+"metascore": "92",
+"genre": "Drama, Thriller",
+"director": "Alfred Hitchcock",
+"actors": "Jon Finch, Barry Foster, Barbara Leigh-Hunt",
+"language": "English",
+"fetched": "2026-12-09"
+},
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Frenzy-768x1083.jpg",
+"ml_src": "goatmm"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/x-men-first-class-2011/",
 "name_ml": "X-\u0d2e\u0d46\u0d7b: \u0d2b\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d4d \u0d15\u0d4d\u0d32\u0d3e\u0d38\u0d4d\u0d38\u0d4d\u200c",
