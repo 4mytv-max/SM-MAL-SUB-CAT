@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-09T00:28:44",
+"generated": "2026-12-10T00:35:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 882,
+"total": 883,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,41 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/survive-2024/",
+"name_ml": "\u0d38\u0d7c\u0d35\u0d48\u0d35\u0d4d",
+"name_en": "Survive",
+"year": "2024",
+"imdb_id": "tt27032708",
+"type": "movie",
+"genres": [
+"Action",
+"Survival",
+"Thriller"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Survive-2024-Bluray-1080p@MMsubtitles.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/IMG_20261209_142642_652.jpg",
+"_lastmod": "2026-12-09T09:02:20+00:00",
+"tmdb_id": 1196470,
+"media": "movie",
+"poster_path": "/7fR3KxswtY8OHHZuOUB9td58CRX.jpg",
+"backdrop_path": "/2xnLwNvea2TSH0M0oc9iEq2KEVp.jpg",
+"overview": "A couple celebrates their son's birthday in the middle of the ocean on their boat. A violent storm hits and it brings up hungry creatures from the depths and they fight for their survival.",
+"omdb": {
+"imdbRating": "4.6",
+"rt": 71,
+"rated": "N/A",
+"runtime": "90 min",
+"metascore": "N/A",
+"genre": "Action, Adventure, Horror",
+"director": "Fr\u00e9d\u00e9ric Jardin",
+"actors": "\u00c9milie Dequenne, Andreas Pietschmann, Lisa Delamar",
+"language": "French, English",
+"fetched": "2026-12-10"
+},
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/IMG_20261209_142642_652-768x1083.jpg",
+"ml_src": "goatmm"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/frenzy-1972/",
 "name_ml": "\u0d2b\u0d4d\u0d30\u0d46\u0d7b\u0d38\u0d3f",
