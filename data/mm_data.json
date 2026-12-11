@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-10T00:35:00",
+"generated": "2026-12-11T00:35:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 883,
+"total": 884,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,40 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/x-men-origins-wolverine-2009/",
+"name_ml": "X-\u0d2e\u0d46\u0d7b \u0d12\u0d31\u0d3f\u0d1c\u0d3f\u0d7b\u0d38\u0d4d : \u0d35\u0d4b\u0d7e\u0d35\u0d46\u0d31\u0d3f\u0d7b",
+"name_en": "X-Men Origins: Wolverine",
+"year": "2009",
+"imdb_id": "tt0458525",
+"type": "movie",
+"genres": [
+"Action",
+"Adventure",
+"Sci-fi"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/X-Men.Origins.Wolverine.2009.BluRay.MovieMirror-1.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/X-Men-Origins-Wolverine.jpg",
+"_lastmod": "2026-12-10T00:00:00+00:00",
+"tmdb_id": 2080,
+"media": "movie",
+"poster_path": "/yj8LbTju1p7CUJg7US2unSBk33s.jpg",
+"backdrop_path": "/p4GzAzjlL7lXIVGvayg7zvzGTSi.jpg",
+"overview": "After seeking to live a normal life after 200 years, Logan sets out to avenge a death by undergoing the mutant Weapon X program and becoming Wolverine.",
+"omdb": {
+"imdbRating": "6.5",
+"rt": 37,
+"rated": "PG-13",
+"runtime": "107 min",
+"metascore": "40",
+"genre": "Action, Sci-Fi",
+"director": "Gavin Hood",
+"actors": "Hugh Jackman, Liev Schreiber, Ryan Reynolds",
+"fetched": "2026-10-26"
+},
+"ml_poster": "https://malayalamsubtitles.org/wp-content/uploads/2020/01/xmen-origns-wolvarine-1-1.jpg.webp",
+"ml_src": "msone"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/survive-2024/",
 "name_ml": "\u0d38\u0d7c\u0d35\u0d48\u0d35\u0d4d",
