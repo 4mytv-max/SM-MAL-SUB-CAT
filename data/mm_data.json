@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-11T00:35:00",
+"generated": "2026-12-12T00:35:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 884,
+"total": 885,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,45 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/naza-2026/",
+"name_ml": "\u0d28\u0d3e\u0d38",
+"name_en": "Naza",
+"year": "2026",
+"imdb_id": "tt44766123",
+"type": "movie",
+"genres": [
+"Documentary"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/NAZA.2026.1080p.WEB-DL.x265.@MMSubtitles.mkv.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Naza.jpg",
+"_lastmod": "2026-12-11T09:22:01+00:00",
+"tmdb_id": 1755291,
+"media": "movie",
+"poster_path": "/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
+"backdrop_path": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+"overview": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+"omdb": {
+"imdbRating": "7.9",
+"rt": 100,
+"rated": "N/A",
+"runtime": "80 min",
+"metascore": "94",
+"genre": "Documentary, War",
+"director": "Yuval Abraham, Rachel Szor",
+"actors": "Yuval Abraham",
+"language": "Hebrew, English, Arabic",
+"fetched": "2026-12-12"
+},
+"mdb": {
+"trakt": 86,
+"letterboxd": 4.5,
+"tomatoes": 100,
+"audience": 99
+},
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Naza-768x1083.jpg",
+"ml_src": "goatmm"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/x-men-origins-wolverine-2009/",
 "name_ml": "X-\u0d2e\u0d46\u0d7b \u0d12\u0d31\u0d3f\u0d1c\u0d3f\u0d7b\u0d38\u0d4d : \u0d35\u0d4b\u0d7e\u0d35\u0d46\u0d31\u0d3f\u0d7b",
