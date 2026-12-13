@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-12T00:35:00",
+"generated": "2026-12-13T00:35:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 885,
+"total": 886,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,40 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/parivarik-manuranjan-2026/",
+"name_ml": "\u0d2a\u0d30\u0d3f\u0d35\u0d3e\u0d31\u0d3f\u0d15\u0d4d \u0d2e\u0d28\u0d41\u0d30\u0d1e\u0d4d\u0d1c\u0d7b",
+"name_en": "Parivarik ManuRanjan",
+"year": "2026",
+"imdb_id": "tt37200939",
+"type": "movie",
+"genres": [
+"Romance",
+"Comedy"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Parivarik.ManuRanjan.2026.1080p.SONYLIV.WEB-DL@MMsubtitiles.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/IMG_20261212_173747_424.jpg",
+"_lastmod": "2026-12-12T12:15:20+00:00",
+"tmdb_id": 1493572,
+"media": "movie",
+"poster_path": "/2gKGkD0pN2Ss9LrHA6tv5hEjHOs.jpg",
+"backdrop_path": "/9j9DtcTGSSZJVrimys2emN5kVh3.jpg",
+"overview": "Ranjan Dubey, Lucknow's most eligible bachelor, finds his search for a bride taking an unexpected turn when Helen, his charming new househelp, walks into his life. With everyone having an opinion on this unlikely duo, will their companionship blossom into love?",
+"omdb": {
+"imdbRating": "N/A",
+"rt": null,
+"rated": "N/A",
+"runtime": "N/A",
+"metascore": "N/A",
+"genre": "Comedy, Romance",
+"director": "Varun V. Sharma",
+"actors": "Karan Chanana, Aklavya Chaudhary, Aditi Rao Hydari",
+"language": "Hindi",
+"fetched": "2026-12-13"
+},
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/IMG_20261212_173747_424-768x1095.jpg",
+"ml_src": "goatmm"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/naza-2026/",
 "name_ml": "\u0d28\u0d3e\u0d38",
