@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-14T00:35:00",
+"generated": "2026-12-16T06:03:10",
 "site": "https://moviemirrorsubtitles.com",
-"total": 887,
+"total": 888,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,42 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/proxies-2026/",
+"name_ml": "\u0d2a\u0d4d\u0d30\u0d4b\u0d15\u0d4d\u0d38\u0d40\u0d38\u0d4d",
+"name_en": "Proxies",
+"year": "2026",
+"imdb_id": "tt38973703",
+"type": "movie",
+"genres": [
+"Crime",
+"Mystery",
+"Thriller"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Proxies.2026.1080p.NF_.WEB-DL.x265.@MMsubtitlrs.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/IMG_20261215_093524_344.jpg",
+"_lastmod": "2026-12-15T11:16:17+00:00",
+"tmdb_id": 1623160,
+"media": "movie",
+"poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+"backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+"overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+"language": "\u0d38\u0d4d\u0d2a\u0d3e\u0d28\u0d3f\u0d37\u0d4d",
+"omdb": {
+"imdbRating": "N/A",
+"rt": null,
+"rated": "N/A",
+"runtime": "N/A",
+"metascore": "N/A",
+"genre": "Thriller",
+"director": "Oriol Paulo",
+"actors": "Josep Maria Alejandre, Mario Casas, Eduard Fern\u00e1ndez",
+"language": "Spanish",
+"fetched": "2026-12-16"
+},
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/IMG_20261215_093524_344-768x1083.jpg",
+"ml_src": "goatmm"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/creepy-2016/",
 "name_ml": "\u0d15\u0d4d\u0d30\u0d40\u0d2a\u0d4d\u0d2a\u0d3f",
