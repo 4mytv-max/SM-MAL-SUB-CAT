@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-16T06:03:10",
+"generated": "2026-12-17T06:05:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 888,
+"total": 889,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,42 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/prahaar-the-untold-story-of-ujjwal-nikam2026/",
+"name_ml": "\u0d2a\u0d4d\u0d30\u0d39\u0d3e\u0d7c : \u0d26 \u0d05\u0d7a\u0d1f\u0d4b\u0d7e\u0d21\u0d4d \u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d4b\u0d31\u0d3f \u0d13\u0d2b\u0d4d \u0d09\u0d1c\u0d4d\u0d35\u0d7d \u0d28\u0d3f\u0d15\u0d02",
+"name_en": "Prahaar: The Untold Story of Ujjwal Nikam",
+"year": "2026",
+"imdb_id": "tt28773062",
+"type": "movie",
+"genres": [
+"Crime",
+"History",
+"Drama"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Prahaar_The_Nikam_Story_2026_HINDI_NF_WEB_DL_DD5_1_H_264_YRNLS_@MMsubtitiles.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Prahar.jpg",
+"_lastmod": "2026-12-16T12:04:59+00:00",
+"tmdb_id": 1081010,
+"media": "movie",
+"poster_path": "/xDmIlymL7XAmWQGlhppFlYhYGD8.jpg",
+"backdrop_path": "/tLhBTwfpQyQTGjR0UqWK6nLsp3k.jpg",
+"overview": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India\u2019s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
+"language": "\u0d39\u0d3f\u0d28\u0d4d\u0d26\u0d3f",
+"omdb": {
+"imdbRating": "N/A",
+"rt": null,
+"rated": "N/A",
+"runtime": "N/A",
+"metascore": "N/A",
+"genre": "Biography, Drama, History",
+"director": "Avinash Arun",
+"actors": "Tarun Sharma, Wamiqa Gabbi, Rajkummar Rao",
+"language": "Hindi",
+"fetched": "2026-12-17"
+},
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Prahar-768x1083.jpg",
+"ml_src": "goatmm"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/proxies-2026/",
 "name_ml": "\u0d2a\u0d4d\u0d30\u0d4b\u0d15\u0d4d\u0d38\u0d40\u0d38\u0d4d",
