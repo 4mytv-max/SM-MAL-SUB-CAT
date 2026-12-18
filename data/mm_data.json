@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-17T06:05:00",
+"generated": "2026-12-18T00:45:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 889,
+"total": 890,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,41 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/kafiradealwiththedevil2026/",
+"name_ml": "\u0d15\u0d3e\u0d2b\u0d3f\u0d7c: \u0d0e \u0d21\u0d40\u0d7d \u0d35\u0d3f\u0d24\u0d4d\u0d24\u0d4d\u200c \u0d26 \u0d21\u0d46\u0d35\u0d3f\u0d7e",
+"name_en": "Kafir: A Deal with the Devil",
+"year": "2018",
+"imdb_id": "tt8517144",
+"type": "movie",
+"genres": [
+"Horror",
+"Thriller"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Kafir.A.Deal_.with_.the_.Devil_.2018.1080p-.WEBRip.@MMSubtitles.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Kafir-A-deal-with-the-devil.jpg",
+"_lastmod": "",
+"tmdb_id": 524933,
+"media": "movie",
+"poster_path": "/xHNKzEEdoiZ1qXjIh712tBrdtkp.jpg",
+"backdrop_path": "/p9MLKLbIn5MnLJprFy8ehlB7gGJ.jpg",
+"overview": "After the bizarre death of their father, two siblings must uncover the root cause of their mother's sudden paranormal terror to save her.",
+"language": "\u0d07\u0d28\u0d4d\u0d24\u0d4b\u0d28\u0d47\u0d37\u0d4d\u0d2f\u0d7b",
+"omdb": {
+"imdbRating": "6.5",
+"rt": null,
+"rated": "TV-MA",
+"runtime": "97 min",
+"metascore": "N/A",
+"genre": "Drama, Horror, Mystery",
+"director": "Azhar Kinoi Lubis",
+"actors": "Putri Ayudya, Sujiwo Tejo, Indah Permatasari",
+"language": "Indonesian",
+"fetched": "2026-12-18"
+},
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Kafir-A-deal-with-the-devil-768x1083.jpg",
+"ml_src": "goatmm"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/prahaar-the-untold-story-of-ujjwal-nikam2026/",
 "name_ml": "\u0d2a\u0d4d\u0d30\u0d39\u0d3e\u0d7c : \u0d26 \u0d05\u0d7a\u0d1f\u0d4b\u0d7e\u0d21\u0d4d \u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d4b\u0d31\u0d3f \u0d13\u0d2b\u0d4d \u0d09\u0d1c\u0d4d\u0d35\u0d7d \u0d28\u0d3f\u0d15\u0d02",
