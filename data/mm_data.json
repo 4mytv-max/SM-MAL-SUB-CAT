@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-18T00:45:00",
+"generated": "2026-12-19T06:00:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 890,
+"total": 891,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,42 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/x-men-2000/",
+"name_ml": "X-\u0d2e\u0d46\u0d7b",
+"name_en": "X-Men",
+"year": "2000",
+"imdb_id": "tt0120903",
+"type": "movie",
+"genres": [
+"Adventure",
+"Action",
+"Science Fiction"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/X-Men.2000.REMASTERED.BluRay.MovieMirror.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/X-Men.jpg",
+"_lastmod": "",
+"tmdb_id": 36657,
+"media": "movie",
+"poster_path": "/bRDAc4GogyS9ci3ow7UnInOcriN.jpg",
+"backdrop_path": "/3QUVzbcNyfGe3ocWkYAT8emK8Co.jpg",
+"overview": "Two mutants, Rogue and Wolverine, come to a private academy for their kind whose resident superhero team, the X-Men, must oppose a terrorist organization with similar powers.",
+"language": "\u0d07\u0d02\u0d17\u0d4d\u0d32\u0d40\u0d37\u0d4d",
+"omdb": {
+"imdbRating": "7.3",
+"rt": 82,
+"rated": "PG-13",
+"runtime": "104 min",
+"metascore": "64",
+"genre": "Action, Adventure, Sci-Fi",
+"director": "Bryan Singer",
+"actors": "Patrick Stewart, Hugh Jackman, Ian McKellen",
+"language": "English",
+"fetched": "2026-12-19"
+},
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/X-Men-768x1083.jpg",
+"ml_src": "goatmm"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/kafiradealwiththedevil2026/",
 "name_ml": "\u0d15\u0d3e\u0d2b\u0d3f\u0d7c: \u0d0e \u0d21\u0d40\u0d7d \u0d35\u0d3f\u0d24\u0d4d\u0d24\u0d4d\u200c \u0d26 \u0d21\u0d46\u0d35\u0d3f\u0d7e",
