@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-19T06:00:00",
+"generated": "2026-12-20T06:00:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 891,
+"total": 892,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,43 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/ramayana-rise-of-a-legend2026/",
+"name_ml": "\u0d30\u0d3e\u0d2e\u0d3e\u0d2f\u0d23 : \u0d31\u0d48\u0d38\u0d4d \u0d13\u0d2b\u0d4d \u0d0e \u0d32\u0d46\u0d1c\u0d7b\u0d21\u0d4d",
+"name_en": "Ramayana : Rise of a Legend",
+"year": "2026",
+"imdb_id": "tt27988879",
+"type": "movie",
+"genres": [
+"Action",
+"Adventure",
+"Fantasy"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Ramayana.2026.EXTENDED.1080p.JHS_.WEB-DL@MMsubtitiles.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Ramayana.jpg",
+"_lastmod": "2026-12-19T12:38:23+00:00",
+"tmdb_id": 656908,
+"media": "movie",
+"poster_path": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+"backdrop_path": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+"overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+"language": "\u0d39\u0d3f\u0d28\u0d4d\u0d26\u0d3f",
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Ramayana-768x1083.jpg",
+"ml_src": "goatmm",
+"omdb": {
+"imdbRating": "N/A",
+"rt": 79,
+"rated": "N/A",
+"runtime": "N/A",
+"metascore": "N/A",
+"genre": "Action, Adventure, Drama",
+"director": "Nitesh Tiwari",
+"actors": "Ranbir Kapoor, Yash, Sai Pallavi",
+"language": "Hindi",
+"fetched": "2026-12-20"
+},
+"cert": "U"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/x-men-2000/",
 "name_ml": "X-\u0d2e\u0d46\u0d7b",
