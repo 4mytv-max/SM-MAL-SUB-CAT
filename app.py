@@ -935,6 +935,48 @@ NEWREL_TTL = 3600  # 1 hour cache
 _newrel_cache = {}
 _newrel_lock = threading.Lock()
 
+_newrel_refreshing = set()
+
+def _swr_releases(key, fetch_fn):
+    """Stale-while-revalidate (2026-12-20): a live row must never hang
+    waiting on a slow/down source site (Team GOAT down since 2026-11-21
+    made smc_new_series time out). Fresh cache returns at once; stale
+    cache returns at once and refreshes in a background thread; with no
+    cache yet, fetch in a thread and wait at most 20s."""
+    with _newrel_lock:
+        e = _newrel_cache.get(key)
+        now = time.time()
+        if e and now - e["at"] < NEWREL_TTL:
+            return e["items"]
+        if key in _newrel_refreshing:
+            return e["items"] if e else []
+        _newrel_refreshing.add(key)
+    def _run():
+        try:
+            fetch_fn()
+        except Exception:
+            pass
+        finally:
+            with _newrel_lock:
+                _newrel_refreshing.discard(key)
+    t = threading.Thread(target=_run, daemon=True)
+    t.start()
+    if e:
+        return e["items"]
+    t.join(20)
+    with _newrel_lock:
+        e2 = _newrel_cache.get(key)
+        return e2["items"] if e2 else []
+
+def _live_msone_releases():
+    return _swr_releases("msone", _fetch_msone_releases)
+
+def _live_goat_releases():
+    return _swr_releases("goat", _fetch_goat_releases)
+
+def _live_mm_releases():
+    return _swr_releases("mm", _fetch_mm_releases)
+
 MSONE_RSS = "https://malayalamsubtitles.org/feed/"
 
 
@@ -1144,7 +1186,7 @@ def _parse_msone_title(raw):
     return en, ml, year
 
 
-def _live_msone_releases():
+def _fetch_msone_releases():
     """10 latest Msone releases from RSS feed (live).
     Falls back to saved data if live fetch fails."""
     with _newrel_lock:
@@ -1309,7 +1351,7 @@ def _live_msone_releases():
     return items
 
 
-def _live_goat_releases():
+def _fetch_goat_releases():
     """Latest Team GOAT releases from homepage (live, newest first)."""
     with _newrel_lock:
         e = _newrel_cache.get("goat")
@@ -1481,7 +1523,7 @@ def _full_msone_items():
     return items
 
 
-def _live_mm_releases():
+def _fetch_mm_releases():
     """Latest Movie Mirror releases from WP API (live, newest first)."""
     with _newrel_lock:
         e = _newrel_cache.get("mm")
@@ -2554,7 +2596,7 @@ def manifest():
     base = request.url_root.rstrip("/")
     return jsonify({
         "id": "com.smmal.catsub.v2",
-        "version": "2.4.42",
+        "version": "2.4.43",
         "name": "Suresh Mulla MAL CATALOG v2",
         "logo": f"{base}/static/logo.png",
         "description": "Malayalam movies, series & documentaries catalog "
