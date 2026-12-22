@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-21T06:00:00",
+"generated": "2026-12-22T06:00:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 893,
+"total": 894,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,43 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/seraphim-falls2006/",
+"name_ml": "\u0d38\u0d46\u0d31\u0d2b\u0d3f\u0d02 \u0d2b\u0d4b\u0d7e\u0d38\u0d4d",
+"name_en": "Seraphim Falls",
+"year": "2006",
+"imdb_id": "tt0479537",
+"type": "movie",
+"genres": [
+"Thriller",
+"Western"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Seraphim.Falls_.2006.720p.BluRay.x264.YIFY@MMSubs.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/IMG_20261221_180149_857.jpg",
+"_lastmod": "2026-12-21T16:15:55+00:00",
+"tmdb_id": 13249,
+"media": "movie",
+"poster_path": "/6uO2nzbRAUNRUba2MaBIQS4gFGt.jpg",
+"backdrop_path": "/kPNnBitz7R2A5XzFT9NanVQGoVQ.jpg",
+"overview": "The Civil War has ended, but Colonel Morsman Carver is on one final mission \u2013 to kill Gideon, no matter what it takes. Launched by a gunshot and propelled by rage, the relentless pursuit takes the two men through frigid snow-capped mountains and arid deserts, far from the comforts and codes of civilisation, into the bloodiest recesses of their own souls.",
+"language": "\u0d07\u0d02\u0d17\u0d4d\u0d32\u0d40\u0d37\u0d4d",
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/IMG_20261221_180149_857.jpg",
+"ml_src": "goatmm",
+"omdb": {
+"imdbRating": "6.6",
+"rt": 58,
+"rated": "R",
+"runtime": "115 min",
+"metascore": "62",
+"genre": "Action, Drama, Thriller",
+"director": "David Von Ancken",
+"actors": "Pierce Brosnan, Liam Neeson, Anjelica Huston",
+"language": "English",
+"fetched": "2026-12-22"
+},
+"cert": "R",
+"card_id": "tt0479537"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/rose-2026/",
 "name_ml": "\u0d31\u0d4b\u0d38\u0d4d",
