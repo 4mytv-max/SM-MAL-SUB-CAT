@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-22T06:00:00",
+"generated": "2026-12-23T06:00:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 894,
+"total": 895,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,42 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/maborosi-1995/",
+"name_ml": "\u0d2e\u0d2c\u0d4b\u0d31\u0d4b\u0d37\u0d3f",
+"name_en": "Maborosi",
+"year": "1995",
+"imdb_id": "tt0113725",
+"type": "movie",
+"genres": [
+"Drama"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Maborosi.1995.BluRay.264.MovieMirror.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Maborosi.jpg",
+"_lastmod": "2026-12-22T12:59:54+00:00",
+"tmdb_id": 18872,
+"media": "movie",
+"poster_path": "/ri9sequtTo9K8I6AQoRbbBzU8F2.jpg",
+"backdrop_path": "/bk8RQN88Hh5jusTKydxCJfDlDNg.jpg",
+"overview": "A tragedy strikes a young woman's life without warning or reason. She continues living while searching for meaning in a lonely world.",
+"language": "\u0d1c\u0d3e\u0d2a\u0d4d\u0d2a\u0d28\u0d40\u0d38\u0d4d",
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Maborosi-768x1083.jpg",
+"ml_src": "goatmm",
+"omdb": {
+"imdbRating": "7.5",
+"rt": 100,
+"rated": "Not Rated",
+"runtime": "110 min",
+"metascore": "92",
+"genre": "Drama",
+"director": "Hirokazu Koreeda",
+"actors": "Makiko Esumi, Takashi Nait\u00f4, Tadanobu Asano",
+"language": "Japanese",
+"fetched": "2026-12-23"
+},
+"cert": "15",
+"card_id": "tt0113725"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/seraphim-falls2006/",
 "name_ml": "\u0d38\u0d46\u0d31\u0d2b\u0d3f\u0d02 \u0d2b\u0d4b\u0d7e\u0d38\u0d4d",
