@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-24T06:00:00",
+"generated": "2026-12-25T06:00:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 896,
+"total": 897,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,41 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/wildwood-2026/",
+"name_ml": "\u0d35\u0d48\u0d7d\u0d21\u0d4d\u200c\u0d35\u0d41\u0d21\u0d4d",
+"name_en": "Wildwood",
+"year": "2026",
+"imdb_id": "tt2056785",
+"type": "movie",
+"genres": [
+"fantasy",
+"adventure",
+"animation"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/WildWood.2026.WEBRip.MovieMirror.zip",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Wildwood.jpg",
+"_lastmod": "2026-12-25T00:30:00+00:00",
+"tmdb_id": 791523,
+"media": "movie",
+"poster_path": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+"backdrop_path": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+"overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+"omdb": {
+"imdbRating": "8.7",
+"rt": 97,
+"rated": "PG-13",
+"runtime": "130 min",
+"metascore": "88",
+"genre": "Animation, Adventure, Fantasy",
+"director": "Travis Knight",
+"actors": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan",
+"language": "English",
+"fetched": "2026-12-25"
+},
+"cert": "PG-13",
+"card_id": "tt2056785"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/fjord-2026/",
 "name_ml": "\u0d2b\u0d4d\u0d2f\u0d4b\u0d21\u0d4d",
