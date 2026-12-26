@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-25T06:00:00",
+"generated": "2026-12-26T06:00:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 897,
+"total": 900,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,112 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/voice-of-a-murderer-2007/",
+"name_ml": "\u0d35\u0d4b\u0d2f\u0d4d\u0d38\u0d4d \u0d13\u0d2b\u0d4d \u0d0e \u0d2e\u0d7c\u0d21\u0d31\u0d7c",
+"name_en": "Voice Of a Murderer",
+"year": "2007",
+"imdb_id": "tt0969268",
+"type": "movie",
+"genres": [
+"Crime",
+"Drama",
+"Mystery",
+"Thriller"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Voice.Of_.A.Murderer.2007.720p-.WEBRip.x264.AAC-YTS@MMsubtitiles-1.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/IMG_20261225_181352_639.jpg",
+"tmdb_id": 104176,
+"media": "movie",
+"poster_path": "/1qpKJuE3cwxaOcWXYwMNNC8f1om.jpg",
+"backdrop_path": "/zf2bEdkV2i9kJEUKiFs7K2qWksR.jpg",
+"overview": "After Gyeong-bae's son is kidnapped, he receives a call from the kidnapper asking for 100 million won. The detectives are teamed up for the case, yet the culprit gets away at every opportunity.",
+"omdb": {
+"imdbRating": "6.7",
+"rt": null,
+"rated": "13+",
+"runtime": "122 min",
+"metascore": "N/A",
+"genre": "Crime, Drama, Mystery",
+"director": "Park Jin-Pyo",
+"actors": "Sul Kyung-gu, Kim Nam-ju, Gang Dong-won",
+"language": "Korean",
+"fetched": "2026-12-26"
+},
+"cert": "13+",
+"card_id": "tt0969268",
+"language": "\u0d15\u0d4a\u0d31\u0d3f\u0d2f\u0d7b"
+},
+{
+"post_url": "https://moviemirrorsubtitles.com/palm-springs-2020/",
+"name_ml": "\u0d2a\u0d3e\u0d02 \u0d38\u0d4d\u0d2a\u0d4d\u0d30\u0d3f\u0d02\u0d17\u0d4d\u0d38\u0d4d",
+"name_en": "Palm Springs",
+"year": "2020",
+"imdb_id": "tt9484998",
+"type": "movie",
+"genres": [
+"Comedy",
+"Fantasy",
+"Mystery"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Palm.Springs.2020.BluRay.MovieMirror.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Palm-Springs.jpg",
+"tmdb_id": 587792,
+"media": "movie",
+"poster_path": "/gnAfqiV7yO3Jq9IntTmwkcaICqc.jpg",
+"backdrop_path": "/d7JUXVvjvVCXWs1mlpyO5ESdWdT.jpg",
+"overview": "When carefree Nyles and reluctant maid of honor Sarah have a chance encounter at a Palm Springs wedding, things get complicated when they find themselves unable to escape the venue, themselves, or each other.",
+"omdb": {
+"imdbRating": "7.4",
+"rt": 95,
+"rated": "R",
+"runtime": "90 min",
+"metascore": "83",
+"genre": "Comedy, Fantasy, Mystery",
+"director": "Max Barbakow",
+"actors": "Andy Samberg, Cristin Milioti, J.K. Simmons",
+"language": "English",
+"fetched": "2026-12-26"
+},
+"cert": "R",
+"card_id": "tt9484998",
+"language": "\u0d07\u0d02\u0d17\u0d4d\u0d32\u0d40\u0d37\u0d4d"
+},
+{
+"post_url": "https://moviemirrorsubtitles.com/wicker-2026/",
+"name_ml": "\u0d35\u0d3f\u0d15\u0d4d\u0d15\u0d7c",
+"name_en": "Wicker",
+"year": "2026",
+"imdb_id": "tt29611136",
+"type": "movie",
+"genres": [
+"Fantasy",
+"Romance",
+"Comedy"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Wicker.2026.1080p.WEBRip.x264.AAC5_.1-YTS.GG-YTS.BZ@MMSubtitles.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/IMG_20261225_115307_313.jpg",
+"tmdb_id": 1195803,
+"media": "movie",
+"poster_path": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+"backdrop_path": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+"overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+"omdb": {
+"imdbRating": "7.4",
+"rt": 94,
+"rated": "R",
+"runtime": "105 min",
+"metascore": "70",
+"genre": "Comedy, Drama, Fantasy",
+"director": "Alex Huston Fischer, Eleanor Wilson",
+"actors": "Olivia Colman, Alexander Skarsg\u00e5rd, Elizabeth Debicki",
+"language": "English",
+"fetched": "2026-12-26"
+},
+"cert": "R",
+"card_id": "tt29611136",
+"language": "\u0d07\u0d02\u0d17\u0d4d\u0d32\u0d40\u0d37\u0d4d"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/wildwood-2026/",
 "name_ml": "\u0d35\u0d48\u0d7d\u0d21\u0d4d\u200c\u0d35\u0d41\u0d21\u0d4d",
