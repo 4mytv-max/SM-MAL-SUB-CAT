@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-26T06:00:00",
+"generated": "2026-12-27T06:00:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 900,
+"total": 901,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,42 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/kauwboy-2026/",
+"name_ml": "\u0d15\u0d57\u0d2c\u0d4b\u0d2f\u0d4d",
+"name_en": "Kauwboy",
+"year": "2012",
+"imdb_id": "tt1776222",
+"type": "movie",
+"genres": [
+"Drama",
+"Family"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Kauwboy.2012.720p.BluRay.x264-ENCOUNTERS@MMsubtitiles.srt.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/IMG_20261226_192156_184.jpg",
+"tmdb_id": 114718,
+"media": "movie",
+"poster_path": "/7H2QE3PzZlK4ATvGeZda0HbjyRh.jpg",
+"backdrop_path": "/hBVqQXjyOyDYpnhmAL9HlspnMtX.jpg",
+"overview": "A lively young boy befriends and attempts to raise an abandoned baby jackdaw unbeknownst to his choleric and disapproving father.",
+"omdb": {
+"imdbRating": "7.1",
+"rt": null,
+"rated": "N/A",
+"runtime": "81 min",
+"metascore": "N/A",
+"genre": "Drama",
+"director": "Boudewijn Koole",
+"actors": "Rick Lens, Loek Peters, Cahit \u00d6lmez",
+"language": "Dutch",
+"fetched": "2026-12-27"
+},
+"cert": "6",
+"card_id": "tt1776222",
+"language": "\u0d21\u0d1a\u0d4d\u0d1a\u0d4d",
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/IMG_20261226_192156_184-768x1083.jpg",
+"ml_src": "goatmm"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/voice-of-a-murderer-2007/",
 "name_ml": "\u0d35\u0d4b\u0d2f\u0d4d\u0d38\u0d4d \u0d13\u0d2b\u0d4d \u0d0e \u0d2e\u0d7c\u0d21\u0d31\u0d7c",
