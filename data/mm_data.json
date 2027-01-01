@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-31T06:00:00",
+"generated": "2027-01-01T06:00:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 905,
+"total": 906,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,39 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/fatherland-2026/",
+"name_ml": "\u0d2b\u0d3e\u0d26\u0d7c\u0d32\u0d3e\u0d7b\u0d21\u0d4d",
+"name_en": "Fatherland",
+"year": "2026",
+"imdb_id": "tt37304295",
+"type": "movie",
+"genres": [
+"Drama"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Fatherland.2026.720p.WEBRip.x264.AAC-YTS.GG-YTS@MMsubtitiles.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2026/12/Fatherland-1.jpg",
+"tmdb_id": 1437696,
+"media": "movie",
+"poster_path": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+"backdrop_path": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+"overview": "In\u00a01949,\u00a0German\u00a0writer Thomas Mann\u00a0and\u00a0his daughter Erika embark on a road trip across a Germany in ruins,\u00a0from\u00a0US-dominated Frankfurt to Soviet-controlled Weimar.",
+"language": "\u0d1c\u0d7c\u0d2e\u0d4d\u0d2e\u0d7b",
+"omdb": {
+"imdbRating": "7.3",
+"rt": 93,
+"rated": "N/A",
+"runtime": "82 min",
+"metascore": "90",
+"genre": "Biography, Drama, History",
+"director": "Pawel Pawlikowski",
+"actors": "Sandra H\u00fcller, Hanns Zischler, August Diehl",
+"language": "German, French, English, Russian",
+"fetched": "2027-01-01"
+},
+"cert": "12A",
+"card_id": "tt37304295"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/beetlejuice-1988/",
 "name_ml": "\u0d2c\u0d40\u0d31\u0d4d\u0d31\u0d3f\u0d7d\u0d1c\u0d4d\u0d2f\u0d42\u0d38\u0d4d",
