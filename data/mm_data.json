@@ -1,7 +1,7 @@
 {
-"generated": "2027-01-01T06:00:00",
+"generated": "2027-01-02T06:00:00",
 "site": "https://moviemirrorsubtitles.com",
-"total": 906,
+"total": 907,
 "missing_imdb": [
 "https://moviemirrorsubtitles.com/the-strait-of-hormuz/"
 ],
@@ -12,6 +12,42 @@
 }
 ],
 "items": [
+{
+"post_url": "https://moviemirrorsubtitles.com/flies-2026/",
+"name_ml": "\u0d2b\u0d4d\u0d32\u0d48\u0d38\u0d4d",
+"name_en": "Flies",
+"year": "2026",
+"imdb_id": "tt35854741",
+"type": "movie",
+"genres": [
+"Comedy",
+"Drama"
+],
+"sub_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2027/01/Flies.Aka_.Moscas.2026.1080p.WEBRip.x264@MMsubtitiles.srt",
+"poster_url": "https://moviemirrorsubtitles.com/wp-content/uploads/2027/01/Flies-726x1024.jpg",
+"tmdb_id": 1437703,
+"media": "movie",
+"poster_path": "/8msXampT9kNOyyKaWkfGZ0bZIzR.jpg",
+"backdrop_path": "/dlVvlYfvpD05KYbKFxEUvskvWWd.jpg",
+"overview": "Olga lives a strictly regulated life without attachments in a vast apartment block. When out of financial necessity she rents a room in her apartment to a man who also sneaks-in his nine-year-old son, an unlikely bond forms. Her carefully controlled world begins to shift, and their lives become intertwined against her will.",
+"language": "\u0d38\u0d4d\u0d2a\u0d3e\u0d28\u0d3f\u0d37\u0d4d",
+"omdb": {
+"imdbRating": "6.2",
+"rt": null,
+"rated": "N/A",
+"runtime": "99 min",
+"metascore": "N/A",
+"genre": "Comedy, Drama",
+"director": "Fernando Eimbcke",
+"actors": "Teresita S\u00e1nchez, Hugo Ram\u00edrez, Bastian Escobar",
+"language": "Spanish",
+"fetched": "2027-01-02"
+},
+"cert": "6",
+"card_id": "tt35854741",
+"ml_poster": "https://moviemirrorsubtitles.com/wp-content/uploads/2027/01/Flies-768x1083.jpg",
+"ml_src": "goatmm"
+},
 {
 "post_url": "https://moviemirrorsubtitles.com/fatherland-2026/",
 "name_ml": "\u0d2b\u0d3e\u0d26\u0d7c\u0d32\u0d3e\u0d7b\u0d21\u0d4d",
